@@ -107,7 +107,7 @@ jobs:
 
     strategy:
       matrix:
-        otp: ['25', '26', '27', '28']
+        otp: ['26', '27', '28']
         elixir: ['1.15', '1.16', '1.17', '1.18', '1.19']
         exclude:
           - elixir: '1.15'
@@ -122,8 +122,6 @@ jobs:
             otp: '28'
           - elixir: '1.18'
             otp: '28'
-          - elixir: '1.19'
-            otp: '25'
         include:
           - elixir: '1.19'
             otp: '28'
