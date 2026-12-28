@@ -44,6 +44,10 @@ list of `Required` too, or a failure in it will not block merges.
 The `lint`, `docs` and `coverage` jobs use the versions in `.tool-versions`. The
 `test` job uses the versions in its own matrix.
 
+The `Lint` job runs `mix deps.get --check-locked` before anything else fetches
+dependencies. Keep it first: a plain `mix deps.get` can rewrite an outdated
+`mix.lock`, and the check would then pass.
+
 ## Releases
 
 Releases are cut by [release-please](https://github.com/googleapis/release-please)
