@@ -12,7 +12,7 @@ permissions:
 jobs:
   required:
     name: Required
-    needs: [coverage, markdown, test]
+    needs: [coverage, docs, markdown, test]
     # Run even when a needed job fails. A skipped job counts as passing for
     # required status checks, so this job must fail instead of being skipped.
     if: always()
