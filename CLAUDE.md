@@ -45,6 +45,10 @@ The `lint`, `docs` and `coverage` jobs use the versions in `.tool-versions`. The
 `test` job lists each Elixir and OTP pair it runs. To test a new version, add its
 pairs to that list.
 
+The `Lint` job runs `mix deps.get --check-locked` before anything else fetches
+dependencies. Keep it first: a plain `mix deps.get` can rewrite an outdated
+`mix.lock`, and the check would then pass.
+
 ## Releases
 
 Releases are cut by [release-please](https://github.com/googleapis/release-please)
