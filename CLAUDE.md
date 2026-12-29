@@ -10,7 +10,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - Run specific test file: `mix test path/to/test_file.exs`
 - Format code: `mix format`
 - Lint: `mix credo`
-- Lint Markdown: `mado check .` (config in `mado.toml`)
+- Lint Markdown: `mado check .` (config in `mado.toml`, needs mado 0.4.0 or later)
 - Coverage: `mix coveralls`
 
 ## Architecture
@@ -34,6 +34,15 @@ Each API resource lives in `lib/incident_io/<resource>_v<n>.ex` (e.g. `IncidentI
 ### Testing
 
 Tests use `IncidentIo.TestCase` (`test/support/test_case.ex`), which wires up `Req.Test` stubs and a `Mox`-backed `IncidentIo.Json.Mock`. Each test file stubs `Req.Test.stub(:incident_io, fn conn -> ... end)` in a `setup` block to return canned JSON responses. Test files mirror the lib structure: `test/<resource>_v<n>_test.exs`.
+
+## CI
+
+`Required` in `.github/workflows/ci.yml` is the only status check that `main`
+needs before a merge. When you add a job to that workflow, add it to the `needs`
+list of `Required` too, or a failure in it will not block merges.
+
+The `lint`, `docs` and `coverage` jobs use the versions in `.tool-versions`. The
+`test` job uses the versions in its own matrix.
 
 ## Releases
 
