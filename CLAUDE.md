@@ -42,7 +42,8 @@ needs before a merge. When you add a job to that workflow, add it to the `needs`
 list of `Required` too, or a failure in it will not block merges.
 
 The `lint`, `docs` and `coverage` jobs use the versions in `.tool-versions`. The
-`test` job uses the versions in its own matrix.
+`test` job lists each Elixir and OTP pair it runs. To test a new version, add its
+pairs to that list.
 
 ## Releases
 
