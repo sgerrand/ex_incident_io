@@ -2,6 +2,13 @@
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [0.3.4](https://github.com/sgerrand/ex_incident_io/compare/v0.3.3...v0.3.4) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** bump plug from 1.20.3 to 1.20.6 ([#221](https://github.com/sgerrand/ex_incident_io/issues/221)) ([84e78d5](https://github.com/sgerrand/ex_incident_io/commit/84e78d5815f0e68df00ecba053ae91850c78e762))
+
 ## [0.3.3](https://github.com/sgerrand/ex_incident_io/compare/v0.3.2...v0.3.3) (2026-10-28)
 
 
