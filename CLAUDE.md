@@ -10,7 +10,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - Run specific test file: `mix test path/to/test_file.exs`
 - Format code: `mix format`
 - Lint: `mix credo`
-- Lint Markdown: `mado check .` (config in `mado.toml`)
+- Lint Markdown: `mado check .` (config in `mado.toml`, needs mado 0.4.0 or later)
 - Coverage: `mix coveralls`
 
 ## Architecture
@@ -42,7 +42,8 @@ needs before a merge. When you add a job to that workflow, add it to the `needs`
 list of `Required` too, or a failure in it will not block merges.
 
 The `lint`, `docs` and `coverage` jobs use the versions in `.tool-versions`. The
-`test` job uses the versions in its own matrix.
+`test` job lists each Elixir and OTP pair it runs. To test a new version, add its
+pairs to that list.
 
 The `Lint` job runs `mix deps.get --check-locked` before anything else fetches
 dependencies. Keep it first: a plain `mix deps.get` can rewrite an outdated

@@ -147,7 +147,7 @@ jobs:
       with:
         persist-credentials: false
     - name: Lint Markdown
-      uses: akiomik/mado@6642676268ddaad6187482ef57d95e218c6b865c # v0.3.2
+      uses: akiomik/mado@176308a272e4057641ae1732e7b87c243b0c7829 # v0.4.0
 
   test:
     name: Tests (Elixir ${{ matrix.elixir }} / OTP ${{ matrix.otp }})
@@ -155,21 +155,16 @@ jobs:
 
     strategy:
       matrix:
-        otp: ['26', '27', '28']
-        elixir: ['1.15', '1.16', '1.17', '1.18', '1.19']
-        exclude:
-          - elixir: '1.15'
-            otp: '27'
-          - elixir: '1.15'
-            otp: '28'
-          - elixir: '1.16'
-            otp: '27'
-          - elixir: '1.16'
-            otp: '28'
-          - elixir: '1.17'
-            otp: '28'
-          - elixir: '1.18'
-            otp: '28'
+        include:
+          - { elixir: '1.15', otp: '26' }
+          - { elixir: '1.16', otp: '26' }
+          - { elixir: '1.17', otp: '26' }
+          - { elixir: '1.17', otp: '27' }
+          - { elixir: '1.18', otp: '26' }
+          - { elixir: '1.18', otp: '27' }
+          - { elixir: '1.19', otp: '26' }
+          - { elixir: '1.19', otp: '27' }
+          - { elixir: '1.19', otp: '28' }
 
     env:
       MIX_ENV: test
