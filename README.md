@@ -33,13 +33,17 @@ You'll need an [incident.io](https://incident.io/) account to use this package.
 
 Add `:incident_io` to the dependencies in your project's `mix.exs`:
 
+<!-- x-release-please-start-version -->
+
 ```elixir
 def deps do
   [
-    {:incident_io, "~> 0.1"}
+    {:incident_io, "~> 0.3.4"}
   ]
 end
 ```
+
+<!-- x-release-please-end -->
 
 ## Getting started
 

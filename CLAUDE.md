@@ -64,6 +64,11 @@ The old `RELEASE_PLEASE_PAT` secret is no longer used. Config and manifest paths
 keep their defaults: `release-please-config.json` and
 `.release-please-manifest.json`.
 
+Release PRs also update the versions in `README.md`, but only between the
+`x-release-please-start-version` and `x-release-please-end` comments. Put these
+comments around any new install example, and write the full version (`0.3.4`,
+not `0.3`).
+
 Merging a release PR tags `vX.Y.Z` and creates a GitHub Release, which fires
 `.github/workflows/publish.yml` to run `mix hex.publish`.
 
