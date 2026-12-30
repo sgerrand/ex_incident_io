@@ -135,6 +135,8 @@ jobs:
       run: mix format --check-formatted
     - name: Check for unused dependencies
       run: mix deps.unlock --check-unused
+    - name: Check for retired packages and security advisories
+      run: mix hex.audit
     - name: Run static code analysis
       run: mix credo --strict
 
