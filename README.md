@@ -141,7 +141,7 @@ Then you can start running the tests.
 mix test
 ```
 
-`bin/setup` installs the pre-commit hook tools (`actionlint`, `check-jsonschema`, `lefthook`, `mado`) and activates the hooks. `mix setup` fetches Elixir dependencies.
+`bin/setup` installs the pre-commit hook tools (`arbitre`, `check-jsonschema`, `lefthook`, `mado`) and activates the hooks. `mix setup` fetches Elixir dependencies.
 
 ### Common commands
 
