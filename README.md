@@ -13,7 +13,7 @@ With just a few lines of code you can begin interacting:
 
 ```elixir
 Mix.install([
-  {:incident_io, "~> 0.3.4"}
+  {:incident_io, "~> 0.3.5"}
 ])
 
 client = IncidentIo.Client.new(%{api_key: System.fetch_env!("INCIDENT_API_KEY")})
@@ -38,7 +38,7 @@ Add `:incident_io` to the dependencies in your project's `mix.exs`:
 ```elixir
 def deps do
   [
-    {:incident_io, "~> 0.3.4"}
+    {:incident_io, "~> 0.3.5"}
   ]
 end
 ```
