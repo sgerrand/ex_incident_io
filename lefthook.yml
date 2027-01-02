@@ -7,11 +7,11 @@ pre-commit:
     mix-format:
       glob: "*.{ex,exs}"
       run: mix format --check-formatted
-    actionlint:
-      glob: ".github/workflows/*.yml"
-      run: actionlint {staged_files}
+    arbitre:
+      glob: ".github/workflows/*.{yml,yaml}"
+      run: arbitre {staged_files}
     check-github-workflows:
-      glob: ".github/workflows/*.yml"
+      glob: ".github/workflows/*.{yml,yaml}"
       run: check-jsonschema --builtin-schema vendor.github-workflows {staged_files}
     check-dependabot:
       glob: ".github/dependabot.{yml,yaml}"
