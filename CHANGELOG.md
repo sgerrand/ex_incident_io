@@ -2,6 +2,14 @@
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [0.3.5](https://github.com/sgerrand/ex_incident_io/compare/v0.3.4...v0.3.5) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** bump plug from 1.20.6 to 1.21.0 ([#232](https://github.com/sgerrand/ex_incident_io/issues/232)) ([6012c44](https://github.com/sgerrand/ex_incident_io/commit/6012c443bc2c3e22a7d18f6751acd93954b3479f))
+* **deps:** clear security advisories and audit packages in CI ([#233](https://github.com/sgerrand/ex_incident_io/issues/233)) ([fe1821f](https://github.com/sgerrand/ex_incident_io/commit/fe1821f7da6f8afe6e511eda75fbc7c86f9e220e))
+
 ## [0.3.4](https://github.com/sgerrand/ex_incident_io/compare/v0.3.3...v0.3.4) (2026-12-29)
 
 
